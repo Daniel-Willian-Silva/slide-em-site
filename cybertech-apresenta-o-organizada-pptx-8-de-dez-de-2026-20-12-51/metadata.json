@@ -1,0 +1,6 @@
+{
+  "name": "CyberTech — Apresentação Organizada (.pptx)",
+  "description": "Organizador e exportador em PowerPoint (.pptx) da apresentação CyberTech: Cultura Digital nas Escolas, dividida para 3 integrantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
